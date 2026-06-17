@@ -1,0 +1,183 @@
+# House Price Prediction Using Regression Models
+
+## Project Overview
+
+Is project me maine House Price Prediction problem par kaam kiya hai. Project ka main objective alag-alag Machine Learning Regression Algorithms ko train aur compare karna tha taaki house prices ko accurately predict kiya ja sake.
+
+Project me data preprocessing, feature engineering, regularization techniques, cross-validation methods aur multiple regression models ka implementation kiya gaya hai.
+
+---
+
+## Dataset Information
+
+Dataset me house properties se related multiple features diye gaye hain jinke basis par house price predict ki gayi hai.
+
+Target Variable:
+
+* House Price
+
+Important Features:
+
+* Bedrooms
+* Bathrooms
+* Living Area
+* Lot Area
+* Floors
+* Waterfront
+* View
+* Condition
+* Grade
+* Year Built
+* Sale Date
+* Aur anya property related attributes
+
+---
+
+## Project Workflow
+
+### 1. Data Loading
+
+Sabse pehle dataset ko Pandas DataFrame me load kiya gaya aur dataset structure ko samjha gaya.
+
+### 2. Data Exploration
+
+Dataset ki basic information check ki gayi:
+
+* Shape of Dataset
+* Data Types
+* Missing Values
+* Feature Overview
+
+### 3. Feature Engineering
+
+Sale Date column ko DateTime format me convert kiya gaya.
+
+Date se additional features create kiye gaye:
+
+* Sale Year
+* Sale Month
+
+Prediction me directly useful na hone wale columns remove kiye gaye.
+
+### 4. Train-Test Split
+
+Dataset ko Training aur Testing sets me divide kiya gaya.
+
+* Training Data = Model Training
+* Testing Data = Model Evaluation
+
+### 5. Feature Scaling
+
+StandardScaler ka use karke numerical features ko scale kiya gaya taaki algorithms better perform kar saken.
+
+---
+
+## Regularization Techniques
+
+### Ridge Regression (L2)
+
+Ridge Regression ka use overfitting reduce karne ke liye kiya gaya. Best alpha value find karne ke liye GridSearchCV use kiya gaya.
+
+### Lasso Regression (L1)
+
+Lasso Regression implement ki gayi jisse feature selection aur model simplification achieve ho sake.
+
+---
+
+## Cross Validation Techniques
+
+Project me model reliability evaluate karne ke liye multiple cross-validation methods use ki gayi.
+
+### K-Fold Cross Validation
+
+Dataset ko multiple folds me divide karke model evaluate kiya gaya.
+
+### Stratified K-Fold Cross Validation
+
+Balanced folds maintain karne ke liye use kiya gaya.
+
+### Time Series Split
+
+Time-based validation perform karne ke liye implement kiya gaya.
+
+---
+
+## Machine Learning Models Used
+
+### 1. Ridge Regression
+
+Regularized Linear Regression model.
+
+### 2. Lasso Regression
+
+Feature selection capability wala regression model.
+
+### 3. Decision Tree Regression
+
+Rule-based regression model jo data ko multiple decision nodes me split karta hai.
+
+### 4. Random Forest Regression
+
+Multiple decision trees ka ensemble model jo prediction accuracy improve karta hai.
+
+### 5. Support Vector Regression (SVR)
+
+Different kernels ke saath implement kiya gaya:
+
+* Linear Kernel
+* Polynomial Kernel
+* RBF Kernel
+
+---
+
+## Evaluation Metrics
+
+Models ko evaluate karne ke liye following metrics use kiye gaye:
+
+* Mean Absolute Error (MAE)
+* Mean Squared Error (MSE)
+* Root Mean Squared Error (RMSE)
+* R² Score
+
+---
+
+## Model Comparison
+
+Sabhi models ke R² Scores compare kiye gaye aur graphical visualization ke through performance analysis ki gayi.
+
+Training Score aur Testing Score compare karke overfitting bhi evaluate ki gayi.
+
+---
+
+## Key Learnings
+
+Is project ke through maine:
+
+* Data Preprocessing
+* Feature Engineering
+* Feature Scaling
+* Regularization Techniques
+* Cross Validation Methods
+* Regression Algorithms
+* Model Evaluation
+* Overfitting Analysis
+
+jaise important Machine Learning concepts ko practically implement kiya.
+
+---
+
+## Technologies Used
+
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Seaborn
+* Scikit-Learn
+* Jupyter Notebook
+
+---
+
+## Conclusion
+
+Is project me multiple regression models ko train aur compare kiya gaya. Regularization aur cross-validation techniques ka use karke model performance evaluate ki gayi. Final objective house price prediction ke liye best-performing model identify karna tha. Is project ne regression modeling aur model evaluation concepts ko practical level par samajhne me madad ki.
